@@ -1,0 +1,2759 @@
+{
+ "source": "onchain",
+ "block": 26572123,
+ "meta": {
+  "rpc_requests": 13,
+  "pairs_checked": 16020,
+  "discovery_s": 10.746,
+  "raw_pools": 664
+ },
+ "tokens": [
+  {
+   "id": 0,
+   "symbol": "WETH",
+   "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "decimals": 18,
+   "price_eth": 1.0
+  },
+  {
+   "id": 1,
+   "symbol": "USDC",
+   "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "decimals": 6,
+   "price_eth": 0.0006938561115873566
+  },
+  {
+   "id": 2,
+   "symbol": "USDT",
+   "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "decimals": 6,
+   "price_eth": 0.0006929891747022845
+  },
+  {
+   "id": 3,
+   "symbol": "DAI",
+   "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+   "decimals": 18,
+   "price_eth": 0.0006938509445124194
+  },
+  {
+   "id": 4,
+   "symbol": "WBTC",
+   "address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+   "decimals": 8,
+   "price_eth": 32.33835753781323
+  },
+  {
+   "id": 5,
+   "symbol": "UNI",
+   "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+   "decimals": 18,
+   "price_eth": 0.002807824906365127
+  },
+  {
+   "id": 6,
+   "symbol": "LINK",
+   "address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+   "decimals": 18,
+   "price_eth": 0.005298986152303036
+  },
+  {
+   "id": 7,
+   "symbol": "AAVE",
+   "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+   "decimals": 18,
+   "price_eth": 0.058299266888692344
+  },
+  {
+   "id": 8,
+   "symbol": "MKR",
+   "address": "0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2",
+   "decimals": 18,
+   "price_eth": 0.7219905902048478
+  },
+  {
+   "id": 9,
+   "symbol": "SUSHI",
+   "address": "0x6b3595068778dd592e39a122f4f5a5cf09c90fe2",
+   "decimals": 18,
+   "price_eth": 8.492512816115368e-05
+  },
+  {
+   "id": 10,
+   "symbol": "CRV",
+   "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+   "decimals": 18,
+   "price_eth": 9.06130158823466e-05
+  },
+  {
+   "id": 11,
+   "symbol": "SHIB",
+   "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+   "decimals": 18,
+   "price_eth": 2.2536241069609966e-09
+  },
+  {
+   "id": 12,
+   "symbol": "PEPE",
+   "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+   "decimals": 18,
+   "price_eth": 2.446557077043645e-09
+  },
+  {
+   "id": 13,
+   "symbol": "MATIC",
+   "address": "0x7d1afa7b718fb893db30a3abc0cfc608aacfebb0",
+   "decimals": 18,
+   "price_eth": 4.344205696897238e-05
+  },
+  {
+   "id": 14,
+   "symbol": "LDO",
+   "address": "0x5a98fcbea516cf06857215779fd812ca3bef1b32",
+   "decimals": 18,
+   "price_eth": 0.000139646187241711
+  },
+  {
+   "id": 15,
+   "symbol": "COMP",
+   "address": "0xc00e94cb662c3520282e6f5717214004a7f26888",
+   "decimals": 18,
+   "price_eth": 0.008180019372687624
+  },
+  {
+   "id": 16,
+   "symbol": "SNX",
+   "address": "0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f",
+   "decimals": 18,
+   "price_eth": 8.112184273700378e-05
+  },
+  {
+   "id": 17,
+   "symbol": "YFI",
+   "address": "0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e",
+   "decimals": 18,
+   "price_eth": 0.9992768369475663
+  },
+  {
+   "id": 18,
+   "symbol": "1INCH",
+   "address": "0x111111111117dc0aa78b770fa6a738034120c302",
+   "decimals": 18,
+   "price_eth": 3.306996399616073e-05
+  },
+  {
+   "id": 19,
+   "symbol": "APE",
+   "address": "0x4d224452801aced8b2f0aebe155379bb5d594381",
+   "decimals": 18,
+   "price_eth": 2.572661454296021e-05
+  },
+  {
+   "id": 20,
+   "symbol": "FXS",
+   "address": "0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0",
+   "decimals": 18,
+   "price_eth": 0.00010984531463577778
+  },
+  {
+   "id": 21,
+   "symbol": "GRT",
+   "address": "0xc944e90c64b2c07662a292be6244bdf05cda44a7",
+   "decimals": 18,
+   "price_eth": 1.0343201706550407e-05
+  },
+  {
+   "id": 22,
+   "symbol": "ENS",
+   "address": "0xc18360217d8f7ab5e7c516566761ea12ce7f9d72",
+   "decimals": 18,
+   "price_eth": 0.0019875668395224863
+  },
+  {
+   "id": 23,
+   "symbol": "FRAX",
+   "address": "0x853d955acef822db058eb8505911ed77f175b99e",
+   "decimals": 18,
+   "price_eth": 0.0006888450272980917
+  },
+  {
+   "id": 24,
+   "symbol": "BAT",
+   "address": "0x0d8775f648430679a709e98d2b0cb6250d2887ef",
+   "decimals": 18,
+   "price_eth": 4.220568703524585e-05
+  },
+  {
+   "id": 25,
+   "symbol": "MANA",
+   "address": "0x0f5d2fb29fb7d3cfee444a200298f468908cc942",
+   "decimals": 18,
+   "price_eth": 3.560165413178223e-05
+  },
+  {
+   "id": 26,
+   "symbol": "SAND",
+   "address": "0x3845badade8e6dff049820680d1f14bd3903a5d0",
+   "decimals": 18,
+   "price_eth": 2.0171753818089595e-05
+  },
+  {
+   "id": 27,
+   "symbol": "LRC",
+   "address": "0xbbbbca6a901c926f240b89eacb641d8aec7aeafd",
+   "decimals": 18,
+   "price_eth": 4.004792171610863e-06
+  },
+  {
+   "id": 28,
+   "symbol": "wstETH",
+   "address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "decimals": 18,
+   "price_eth": 1.2504387586821302
+  },
+  {
+   "id": 29,
+   "symbol": "FTM",
+   "address": "0x4e15361fd6b4bb609fa63c81a2be19d873717870",
+   "decimals": 18,
+   "price_eth": 1.7785510672952567e-05
+  },
+  {
+   "id": 30,
+   "symbol": "BAL",
+   "address": "0xba100000625a3754423978a60c9317c58a424e3d",
+   "decimals": 18,
+   "price_eth": 7.7411739342956e-05
+  },
+  {
+   "id": 31,
+   "symbol": "ZRX",
+   "address": "0xe41d2489571d322189246dafa5ebde1f4699f498",
+   "decimals": 18,
+   "price_eth": 4.487487366726879e-05
+  },
+  {
+   "id": 32,
+   "symbol": "UMA",
+   "address": "0x04fa0d235c4abf4bcf4787af4cf447de572ef828",
+   "decimals": 18,
+   "price_eth": 0.00013448794191600732
+  },
+  {
+   "id": 33,
+   "symbol": "OCEAN",
+   "address": "0x967da4048cd07ab37855c090aaf366e4ce1b9f48",
+   "decimals": 18,
+   "price_eth": 6.543317190305374e-05
+  },
+  {
+   "id": 34,
+   "symbol": "ILV",
+   "address": "0x767fe9edc9e0df98e07454847909b5e959d7ca0e",
+   "decimals": 18,
+   "price_eth": 0.001346614081757688
+  },
+  {
+   "id": 35,
+   "symbol": "AXS",
+   "address": "0xbb0e17ef65f82ab018d8edd776e8dd940327b28b",
+   "decimals": 18,
+   "price_eth": 0.0003637263213673808
+  },
+  {
+   "id": 36,
+   "symbol": "HEX",
+   "address": "0x2b591e99afe9f32eaa6214f7b7629768c40eeb39",
+   "decimals": 8,
+   "price_eth": 2.6728009005401005e-07
+  },
+  {
+   "id": 37,
+   "symbol": "stETH",
+   "address": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+   "decimals": 18,
+   "price_eth": 0.9946422339408848
+  },
+  {
+   "id": 38,
+   "symbol": "LUSD",
+   "address": "0x5f98805a4e8be255a32880fdec7f6728c6568ba0",
+   "decimals": 18,
+   "price_eth": 0.0007053726572866505
+  },
+  {
+   "id": 39,
+   "symbol": "TUSD",
+   "address": "0x0000000000085d4780b73119b644ae5ecd22b376",
+   "decimals": 18,
+   "price_eth": 0.0006886283820942945
+  },
+  {
+   "id": 40,
+   "symbol": "USDP",
+   "address": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+   "decimals": 18,
+   "price_eth": 0.0007013722047073268
+  },
+  {
+   "id": 41,
+   "symbol": "sUSD",
+   "address": "0x57ab1ec28d129707052df4df418d58a2d46d5f51",
+   "decimals": 18,
+   "price_eth": 0.0001576148810845526
+  },
+  {
+   "id": 42,
+   "symbol": "BUSD",
+   "address": "0x4fabb145d64652a948d72533023f6e7a623c7c53",
+   "decimals": 18,
+   "price_eth": 0.0006911202129155637
+  },
+  {
+   "id": 43,
+   "symbol": "GNO",
+   "address": "0x6810e776880c02933d47db1b9fc05908e5386b96",
+   "decimals": 18,
+   "price_eth": 0.05239388502946456
+  },
+  {
+   "id": 44,
+   "symbol": "CVX",
+   "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+   "decimals": 18,
+   "price_eth": 0.00058735603446434
+  },
+  {
+   "id": 45,
+   "symbol": "SPELL",
+   "address": "0x090185f2135308bad17527004364ebcc2d37e5f6",
+   "decimals": 18,
+   "price_eth": 3.4604290688588304e-08
+  },
+  {
+   "id": 46,
+   "symbol": "ALCX",
+   "address": "0xdbdb4d16eda451d0503b854cf79d55697f90c8df",
+   "decimals": 18,
+   "price_eth": 0.000985695178849393
+  },
+  {
+   "id": 47,
+   "symbol": "INJ",
+   "address": "0xe28b3b32b6c345a34ff64674606124dd5aceca30",
+   "decimals": 18,
+   "price_eth": 0.0037956432472079655
+  },
+  {
+   "id": 48,
+   "symbol": "RNDR",
+   "address": "0x6de037ef9ad2725eb40118bb1702ebb27e4aeb24",
+   "decimals": 18,
+   "price_eth": 0.0007455173781369137
+  },
+  {
+   "id": 49,
+   "symbol": "IMX",
+   "address": "0xf57e7e7c23978c3caec3c3548e3d615c346e79ff",
+   "decimals": 18,
+   "price_eth": 5.496454779775768e-05
+  },
+  {
+   "id": 50,
+   "symbol": "QNT",
+   "address": "0x4a220e6096b25eadb88358cb44068a3248254675",
+   "decimals": 18,
+   "price_eth": 0.08200422302355942
+  },
+  {
+   "id": 51,
+   "symbol": "CHZ",
+   "address": "0x3506424f91fd33084466f402d5d97f05f8e3b4af",
+   "decimals": 18,
+   "price_eth": 5.050334705271702e-06
+  },
+  {
+   "id": 52,
+   "symbol": "ENJ",
+   "address": "0xf629cbd94d3791c9250152bd8dfbdf380e2a3b9c",
+   "decimals": 18,
+   "price_eth": 2.357971237260252e-05
+  },
+  {
+   "id": 53,
+   "symbol": "DYDX",
+   "address": "0x92d6c1e31e14520e676a687f0a93788b716beff5",
+   "decimals": 18,
+   "price_eth": 1.8021606975968184e-05
+  },
+  {
+   "id": 54,
+   "symbol": "BNT",
+   "address": "0x1f573d6fb3f13d689ff844b4ce37794d79a7ff1c",
+   "decimals": 18,
+   "price_eth": 0.0001292860354959882
+  },
+  {
+   "id": 55,
+   "symbol": "REN",
+   "address": "0x408e41876cccdc0f92210600ef50372656052a38",
+   "decimals": 18,
+   "price_eth": 1.4959445500767325e-06
+  },
+  {
+   "id": 56,
+   "symbol": "STORJ",
+   "address": "0xb64ef51c888972c908cfacf59b47c1afbc0ab8ac",
+   "decimals": 8,
+   "price_eth": 7.148810915993032e-06
+  },
+  {
+   "id": 57,
+   "symbol": "OMG",
+   "address": "0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
+   "decimals": 18,
+   "price_eth": 2.218487704338779e-05
+  },
+  {
+   "id": 58,
+   "symbol": "AMPL",
+   "address": "0xd46ba6d942050d489dbd938a2c909a5d5039a161",
+   "decimals": 9,
+   "price_eth": 0.0009302374988777371
+  },
+  {
+   "id": 59,
+   "symbol": "FLOKI",
+   "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+   "decimals": 9,
+   "price_eth": 1.0213753359848412e-08
+  },
+  {
+   "id": 60,
+   "symbol": "ELON",
+   "address": "0x761d38e5ddf6ccf6cf7c55759d5210750b5d60f3",
+   "decimals": 18,
+   "price_eth": 1.0007571891456396e-11
+  },
+  {
+   "id": 61,
+   "symbol": "LQTY",
+   "address": "0x6dea81c8171d0ba574754ef6f8b412f2ed88c54d",
+   "decimals": 18,
+   "price_eth": 7.883940560211978e-05
+  },
+  {
+   "id": 62,
+   "symbol": "TORN",
+   "address": "0x77777feddddffc19ff86db637967013e6c6a116c",
+   "decimals": 18,
+   "price_eth": 0.0018501044343087099
+  },
+  {
+   "id": 63,
+   "symbol": "FTX Token",
+   "address": "0x50d1c9771902476076ecfc8b2a83ad6b9355a4c9",
+   "decimals": 18,
+   "price_eth": 0.00010393615494430935
+  },
+  {
+   "id": 64,
+   "symbol": "CEL",
+   "address": "0xaaaebe6fe48e54f431b0c390cfaf0b017d09d42d",
+   "decimals": 4,
+   "price_eth": 2.870652207503509e-06
+  },
+  {
+   "id": 65,
+   "symbol": "NEXO",
+   "address": "0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206",
+   "decimals": 18,
+   "price_eth": 0.00036362080886899895
+  },
+  {
+   "id": 66,
+   "symbol": "AMP",
+   "address": "0xff20817765cb7f73d4bde2e66e067e58d11095c2",
+   "decimals": 18,
+   "price_eth": 3.135141345884026e-07
+  },
+  {
+   "id": 67,
+   "symbol": "PAXG",
+   "address": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+   "decimals": 18,
+   "price_eth": 2.6083118368545692
+  },
+  {
+   "id": 68,
+   "symbol": "MIM",
+   "address": "0x99d8a9c45b2eca8864373a26d1459e3dff1e17f3",
+   "decimals": 18,
+   "price_eth": 1.0765926606600905e-05
+  },
+  {
+   "id": 69,
+   "symbol": "DPI",
+   "address": "0x1494ca1f11d487c2bbe4543e90080aeba4ba3c2b",
+   "decimals": 18,
+   "price_eth": 0.02372638783717003
+  },
+  {
+   "id": 70,
+   "symbol": "RAI",
+   "address": "0x03ab458634910aad20ef5f1c8ee96f1d6ac54919",
+   "decimals": 18,
+   "price_eth": 0.001165848010968627
+  },
+  {
+   "id": 71,
+   "symbol": "MASK",
+   "address": "0x69af81e73a73b40adf4f3d4223cd9b1ece623074",
+   "decimals": 18,
+   "price_eth": 0.00016357506238641703
+  },
+  {
+   "id": 72,
+   "symbol": "AUDIO",
+   "address": "0x18aaa7115705e8be94bffebde57af9bfc265b998",
+   "decimals": 18,
+   "price_eth": 5.932092327483276e-06
+  },
+  {
+   "id": 73,
+   "symbol": "ANKR",
+   "address": "0x8290333cef9e6d528dd5618fb97a76f268f3edd4",
+   "decimals": 18,
+   "price_eth": 1.8241014525962494e-06
+  },
+  {
+   "id": 74,
+   "symbol": "SKL",
+   "address": "0x00c83aecc790e8a4453e5dd3b0b4b3680501a7a7",
+   "decimals": 18,
+   "price_eth": 1.5674603847636045e-06
+  },
+  {
+   "id": 75,
+   "symbol": "API3",
+   "address": "0x0b38210ea11411557c13457d4da7dc6ea731b88a",
+   "decimals": 18,
+   "price_eth": 0.00010119080860086943
+  },
+  {
+   "id": 76,
+   "symbol": "BADGER",
+   "address": "0x3472a5a71965499acd81997a54bba8d852c6e53d",
+   "decimals": 18,
+   "price_eth": 0.00012169074045004222
+  },
+  {
+   "id": 77,
+   "symbol": "PEOPLE",
+   "address": "0x7a58c0be72be218b41c608b7fe7c5bb630736c71",
+   "decimals": 18,
+   "price_eth": 2.7568835104436635e-06
+  },
+  {
+   "id": 78,
+   "symbol": "LPT",
+   "address": "0x58b6a8a3302369daec383334672404ee733ab239",
+   "decimals": 18,
+   "price_eth": 0.0006267681496114653
+  },
+  {
+   "id": 79,
+   "symbol": "OGN",
+   "address": "0x8207c1ffc5b6804f6024322ccf34f29c3541ae26",
+   "decimals": 18,
+   "price_eth": 1.0695359542954173e-05
+  },
+  {
+   "id": 80,
+   "symbol": "NMR",
+   "address": "0x1776e1f26f98b1a5df9cd347953a26dd3cb46671",
+   "decimals": 18,
+   "price_eth": 0.004260724192530325
+  }
+ ],
+ "pools": [
+  {
+   "id": 0,
+   "address": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+   "dex": "UniswapV2",
+   "token0": 1,
+   "token1": 0,
+   "reserve0": "7773541132528",
+   "reserve1": "5393719023480254141311",
+   "fee_bps": 30,
+   "tvl_eth": 10787.438046960508
+  },
+  {
+   "id": 1,
+   "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 2,
+   "reserve0": "3910043331309457225795",
+   "reserve1": "5642286306982",
+   "fee_bps": 30,
+   "tvl_eth": 7820.0866626189145
+  },
+  {
+   "id": 2,
+   "address": "0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
+   "dex": "UniswapV2",
+   "token0": 3,
+   "token1": 0,
+   "reserve0": "2944062137122094745118211",
+   "reserve1": "2042740294545417639216",
+   "fee_bps": 30,
+   "tvl_eth": 4085.4805890908347
+  },
+  {
+   "id": 3,
+   "address": "0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+   "dex": "UniswapV2",
+   "token0": 4,
+   "token1": 0,
+   "reserve0": "5452662591",
+   "reserve1": "1763301524008170692222",
+   "fee_bps": 30,
+   "tvl_eth": 3526.6030480163413
+  },
+  {
+   "id": 4,
+   "address": "0xd3d2e2692501a5c9ca623199d38826e513033a17",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 0,
+   "reserve0": "258224831844159959271171",
+   "reserve1": "725050114293978998480",
+   "fee_bps": 30,
+   "tvl_eth": 1450.100228587958
+  },
+  {
+   "id": 5,
+   "address": "0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+   "dex": "UniswapV2",
+   "token0": 6,
+   "token1": 0,
+   "reserve0": "55965652011177436277143",
+   "reserve1": "296561215011839784806",
+   "fee_bps": 30,
+   "tvl_eth": 593.1224300236796
+  },
+  {
+   "id": 6,
+   "address": "0xdfc14d2af169b0d36c4eff567ada9b2e0cae044f",
+   "dex": "UniswapV2",
+   "token0": 7,
+   "token1": 0,
+   "reserve0": "277803657432195956506",
+   "reserve1": "16195749567294452519",
+   "fee_bps": 30,
+   "tvl_eth": 32.391499134588905
+  },
+  {
+   "id": 7,
+   "address": "0xc2adda861f89bbb333c90c492cb837741916a225",
+   "dex": "UniswapV2",
+   "token0": 8,
+   "token1": 0,
+   "reserve0": "410385054935282196989",
+   "reserve1": "296294148023973250528",
+   "fee_bps": 30,
+   "tvl_eth": 592.5882960479465
+  },
+  {
+   "id": 8,
+   "address": "0xce84867c3c02b05dc570d0135103d3fb9cc19433",
+   "dex": "UniswapV2",
+   "token0": 9,
+   "token1": 0,
+   "reserve0": "291520703653621454919419",
+   "reserve1": "24757360293955013277",
+   "fee_bps": 30,
+   "tvl_eth": 49.51472058791003
+  },
+  {
+   "id": 9,
+   "address": "0x3da1313ae46132a397d90d95b1424a9a7e3e0fce",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 10,
+   "reserve0": "18148753040151960038",
+   "reserve1": "200288588382452651247367",
+   "fee_bps": 30,
+   "tvl_eth": 36.29750608030392
+  },
+  {
+   "id": 10,
+   "address": "0x811beed0119b4afce20d2583eb608c6f7af1954f",
+   "dex": "UniswapV2",
+   "token0": 11,
+   "token1": 0,
+   "reserve0": "50768323723887138225865245733",
+   "reserve1": "114499551591747983637",
+   "fee_bps": 30,
+   "tvl_eth": 228.82543642830385
+  },
+  {
+   "id": 11,
+   "address": "0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+   "dex": "UniswapV2",
+   "token0": 12,
+   "token1": 0,
+   "reserve0": "3042493139606846332000023411301",
+   "reserve1": "7443633122561868990752",
+   "fee_bps": 30,
+   "tvl_eth": 14887.266245123736
+  },
+  {
+   "id": 12,
+   "address": "0x819f3450da6f110ba6ea52195b3beafa246062de",
+   "dex": "UniswapV2",
+   "token0": 13,
+   "token1": 0,
+   "reserve0": "1222530168904887950987722",
+   "reserve1": "53109225243853575747",
+   "fee_bps": 30,
+   "tvl_eth": 106.21845048770714
+  },
+  {
+   "id": 13,
+   "address": "0x454f11d58e27858926d7a4ece8bfea2c33e97b13",
+   "dex": "UniswapV2",
+   "token0": 14,
+   "token1": 0,
+   "reserve0": "17144134081876880749538",
+   "reserve1": "2389018285268046079",
+   "fee_bps": 30,
+   "tvl_eth": 4.778036570536092
+  },
+  {
+   "id": 14,
+   "address": "0xcffdded873554f362ac02f8fb1f02e5ada10516f",
+   "dex": "UniswapV2",
+   "token0": 15,
+   "token1": 0,
+   "reserve0": "3700672022533154472057",
+   "reserve1": "30271568836284297625",
+   "fee_bps": 30,
+   "tvl_eth": 60.54313767256859
+  },
+  {
+   "id": 15,
+   "address": "0x43ae24960e5534731fc831386c07755a2dc33d47",
+   "dex": "UniswapV2",
+   "token0": 16,
+   "token1": 0,
+   "reserve0": "249182604606503341668046",
+   "reserve1": "20214152063685757258",
+   "fee_bps": 30,
+   "tvl_eth": 40.42830412737151
+  },
+  {
+   "id": 16,
+   "address": "0x2fdbadf3c4d5a8666bc06645b8358ab803996e28",
+   "dex": "UniswapV2",
+   "token0": 17,
+   "token1": 0,
+   "reserve0": "30313743526193829548",
+   "reserve1": "30291821746894732699",
+   "fee_bps": 30,
+   "tvl_eth": 60.58364349378947
+  },
+  {
+   "id": 17,
+   "address": "0x26aad2da94c59524ac0d93f6d6cbf9071d7086f2",
+   "dex": "UniswapV2",
+   "token0": 18,
+   "token1": 0,
+   "reserve0": "90978732447740200705374",
+   "reserve1": "3008663406463108579",
+   "fee_bps": 30,
+   "tvl_eth": 6.017326812926216
+  },
+  {
+   "id": 18,
+   "address": "0xb011eeaab8bf0c6de75510128da95498e4b7e67f",
+   "dex": "UniswapV2",
+   "token0": 19,
+   "token1": 0,
+   "reserve0": "62665214742357152239483",
+   "reserve1": "1612163824928450112",
+   "fee_bps": 30,
+   "tvl_eth": 3.2243276498569
+  },
+  {
+   "id": 19,
+   "address": "0xecba967d84fcf0405f6b32bc45f4d36bfdbb2e81",
+   "dex": "UniswapV2",
+   "token0": 20,
+   "token1": 0,
+   "reserve0": "12562175756127226645727",
+   "reserve1": "1371302990742879653",
+   "fee_bps": 30,
+   "tvl_eth": 2.7426059814857595
+  },
+  {
+   "id": 20,
+   "address": "0x2e81ec0b8b4022fac83a21b2f2b4b8f5ed744d70",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 21,
+   "reserve0": "34211411645380240065",
+   "reserve1": "3307622979421735554305287",
+   "fee_bps": 30,
+   "tvl_eth": 68.42282329076048
+  },
+  {
+   "id": 21,
+   "address": "0xb87b65dacc6171b3ca8c4a934601d0fcb6c61049",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 22,
+   "reserve0": "3304591092776773546",
+   "reserve1": "1660476664920192573241",
+   "fee_bps": 30,
+   "tvl_eth": 6.600616713992531
+  },
+  {
+   "id": 22,
+   "address": "0xfd0a40bc83c5fae4203dec7e5929b446b07d1c76",
+   "dex": "UniswapV2",
+   "token0": 23,
+   "token1": 0,
+   "reserve0": "4878225303776394533470",
+   "reserve1": "3381375281070271445",
+   "fee_bps": 30,
+   "tvl_eth": 6.720682485092185
+  },
+  {
+   "id": 23,
+   "address": "0xb6909b960dbbe7392d405429eb2b3649752b4838",
+   "dex": "UniswapV2",
+   "token0": 24,
+   "token1": 0,
+   "reserve0": "796890794894559429552899",
+   "reserve1": "33633323490588065966",
+   "fee_bps": 30,
+   "tvl_eth": 67.26664698117614
+  },
+  {
+   "id": 24,
+   "address": "0x11b1f53204d03e5529f09eb3091939e4fd8c9cf3",
+   "dex": "UniswapV2",
+   "token0": 25,
+   "token1": 0,
+   "reserve0": "483607979652041932194178",
+   "reserve1": "17217244026941972025",
+   "fee_bps": 30,
+   "tvl_eth": 34.434488053883946
+  },
+  {
+   "id": 25,
+   "address": "0x3dd49f67e9d5bc4c5e6634b3f70bfd9dc1b6bd74",
+   "dex": "UniswapV2",
+   "token0": 26,
+   "token1": 0,
+   "reserve0": "3927361722429517009902894",
+   "reserve1": "79221773819436540307",
+   "fee_bps": 30,
+   "tvl_eth": 158.44354763887307
+  },
+  {
+   "id": 26,
+   "address": "0x8878df9e1a7c87dcbf6d3999d997f262c05d8c70",
+   "dex": "UniswapV2",
+   "token0": 27,
+   "token1": 0,
+   "reserve0": "937989708747472580932803",
+   "reserve1": "3756453842643432058",
+   "fee_bps": 30,
+   "tvl_eth": 7.512907685286864
+  },
+  {
+   "id": 27,
+   "address": "0x3f3ee751ab00246cb0beec2e904ef51e18ac4d77",
+   "dex": "UniswapV2",
+   "token0": 28,
+   "token1": 0,
+   "reserve0": "96111076279372627",
+   "reserve1": "120120879874844838",
+   "fee_bps": 30,
+   "tvl_eth": 0.24024175974968967
+  },
+  {
+   "id": 28,
+   "address": "0x1ffc57cada109985ad896a69fbcebd565db4290e",
+   "dex": "UniswapV2",
+   "token0": 29,
+   "token1": 0,
+   "reserve0": "10805054814696462802396",
+   "reserve1": "192014013705926771",
+   "fee_bps": 30,
+   "tvl_eth": 0.38402802741185355
+  },
+  {
+   "id": 29,
+   "address": "0xa70d458a4d9bc0e6571565faee18a48da5c0d593",
+   "dex": "UniswapV2",
+   "token0": 30,
+   "token1": 0,
+   "reserve0": "3000608819211268467795",
+   "reserve1": "232282347782957701",
+   "fee_bps": 30,
+   "tvl_eth": 0.4645646955659154
+  },
+  {
+   "id": 30,
+   "address": "0xc6f348dd3b91a56d117ec0071c1e9b83c0996de4",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 31,
+   "reserve0": "9789362038096834410",
+   "reserve1": "218147957600537624972971",
+   "fee_bps": 30,
+   "tvl_eth": 19.57872407619367
+  },
+  {
+   "id": 31,
+   "address": "0x88d97d199b9ed37c29d846d00d443de980832a22",
+   "dex": "UniswapV2",
+   "token0": 32,
+   "token1": 0,
+   "reserve0": "8714066546745192231348",
+   "reserve1": "1176770229421825822",
+   "fee_bps": 30,
+   "tvl_eth": 2.3438737511817798
+  },
+  {
+   "id": 32,
+   "address": "0x9b7dad79fc16106b47a3dab791f389c167e15eb0",
+   "dex": "UniswapV2",
+   "token0": 33,
+   "token1": 0,
+   "reserve0": "4087099948546983967936725",
+   "reserve1": "267431913518236935701",
+   "fee_bps": 30,
+   "tvl_eth": 534.8638270364738
+  },
+  {
+   "id": 33,
+   "address": "0xa040832b1e5026da6dc843e6773a9e4d02fff9b1",
+   "dex": "UniswapV2",
+   "token0": 35,
+   "token1": 0,
+   "reserve0": "576339701327704483390",
+   "reserve1": "204430145054035160",
+   "fee_bps": 30,
+   "tvl_eth": 0.40886029010807035
+  },
+  {
+   "id": 34,
+   "address": "0x55d5c232d921b9eaa6b37b5845e439acd04b4dba",
+   "dex": "UniswapV2",
+   "token0": 36,
+   "token1": 0,
+   "reserve0": "29074565137091821",
+   "reserve1": "77710523881230830339",
+   "fee_bps": 30,
+   "tvl_eth": 155.42104776246165
+  },
+  {
+   "id": 35,
+   "address": "0x4028daac072e492d34a3afdbef0ba7e35d8b55c4",
+   "dex": "UniswapV2",
+   "token0": 37,
+   "token1": 0,
+   "reserve0": "42630422639303337691",
+   "reserve1": "42402018807800743639",
+   "fee_bps": 30,
+   "tvl_eth": 84.80403761560149
+  },
+  {
+   "id": 36,
+   "address": "0xf20ef17b889b437c151eb5ba15a47bfc62bff469",
+   "dex": "UniswapV2",
+   "token0": 38,
+   "token1": 0,
+   "reserve0": "3427398872578330275964",
+   "reserve1": "2417593450331846515",
+   "fee_bps": 30,
+   "tvl_eth": 4.835186900663693
+  },
+  {
+   "id": 37,
+   "address": "0xb4d0d9df2738abe81b87b66c80851292492d1404",
+   "dex": "UniswapV2",
+   "token0": 39,
+   "token1": 0,
+   "reserve0": "4148633137131319565144",
+   "reserve1": "2890822947817836410",
+   "fee_bps": 30,
+   "tvl_eth": 5.713733050251037
+  },
+  {
+   "id": 38,
+   "address": "0x598e7a017dace2534bc3f7496124c89425b1e165",
+   "dex": "UniswapV2",
+   "token0": 40,
+   "token1": 0,
+   "reserve0": "134085174839931010280",
+   "reserve1": "95529015640486768",
+   "fee_bps": 30,
+   "tvl_eth": 0.1880872293920996
+  },
+  {
+   "id": 39,
+   "address": "0xc2923b8a9683556a3640ccc2961b2f52b5c4459a",
+   "dex": "UniswapV2",
+   "token0": 42,
+   "token1": 0,
+   "reserve0": "94121219422270106177",
+   "reserve1": "64289448302788027",
+   "fee_bps": 30,
+   "tvl_eth": 0.12857889660557606
+  },
+  {
+   "id": 40,
+   "address": "0x3e8468f66d30fc99f745481d4b383f89861702c6",
+   "dex": "UniswapV2",
+   "token0": 43,
+   "token1": 0,
+   "reserve0": "14034791324609905179",
+   "reserve1": "735337243074137940",
+   "fee_bps": 30,
+   "tvl_eth": 1.470674486148276
+  },
+  {
+   "id": 41,
+   "address": "0x3c70f4faea49e50adc8305f2e1aa0ea326a54ffc",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 47,
+   "reserve0": "3372595815443647817",
+   "reserve1": "888543942564805869821",
+   "fee_bps": 30,
+   "tvl_eth": 6.7451916308872955
+  },
+  {
+   "id": 42,
+   "address": "0xc0a6bb3d31bb63033176edba7c48542d6b4e406d",
+   "dex": "UniswapV2",
+   "token0": 48,
+   "token1": 0,
+   "reserve0": "105910112630156960941292",
+   "reserve1": "78957829486219857382",
+   "fee_bps": 30,
+   "tvl_eth": 157.9156589724397
+  },
+  {
+   "id": 43,
+   "address": "0x0149ebe930260ccfdaaa8e3081b4c39446b6f491",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 49,
+   "reserve0": "1058606706902828814",
+   "reserve1": "19418445509576668319325",
+   "fee_bps": 30,
+   "tvl_eth": 2.1172134138056578
+  },
+  {
+   "id": 44,
+   "address": "0x0c4a68cf6857cc76fe946d04fe85fac5fae9625e",
+   "dex": "UniswapV2",
+   "token0": 50,
+   "token1": 0,
+   "reserve0": "298812429432961079445",
+   "reserve1": "24503881105432152373",
+   "fee_bps": 30,
+   "tvl_eth": 49.00776221086431
+  },
+  {
+   "id": 45,
+   "address": "0xff58711683be66dad6e0e20e0043af46fc7f5f49",
+   "dex": "UniswapV2",
+   "token0": 51,
+   "token1": 0,
+   "reserve0": "47228562646066565153676",
+   "reserve1": "238520049011528709",
+   "fee_bps": 30,
+   "tvl_eth": 0.47704009802305736
+  },
+  {
+   "id": 46,
+   "address": "0xe56c60b5f9f7b5fc70de0eb79c6ee7d00efa2625",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 52,
+   "reserve0": "18870009684247158966",
+   "reserve1": "800264625202654896124080",
+   "fee_bps": 30,
+   "tvl_eth": 37.740019368494316
+  },
+  {
+   "id": 47,
+   "address": "0xf660809b6d2d34cc43f620a9b22a40895365a5f8",
+   "dex": "UniswapV2",
+   "token0": 53,
+   "token1": 0,
+   "reserve0": "37458638312096746476693",
+   "reserve1": "673048785544336039",
+   "fee_bps": 30,
+   "tvl_eth": 1.346097571088672
+  },
+  {
+   "id": 48,
+   "address": "0x3fd4cf9303c4bc9e13772618828712c8eac7dd2f",
+   "dex": "UniswapV2",
+   "token0": 54,
+   "token1": 0,
+   "reserve0": "2684161237209480705756",
+   "reserve1": "347024564990820528",
+   "fee_bps": 30,
+   "tvl_eth": 0.694049129981641
+  },
+  {
+   "id": 49,
+   "address": "0x8bd1661da98ebdd3bd080f0be4e6d9be8ce9858c",
+   "dex": "UniswapV2",
+   "token0": 55,
+   "token1": 0,
+   "reserve0": "1709844459986712438145802",
+   "reserve1": "2557832501396016095",
+   "fee_bps": 30,
+   "tvl_eth": 5.115665002792032
+  },
+  {
+   "id": 50,
+   "address": "0xaef16913b6c50ebcf627a394921f306985fc8604",
+   "dex": "UniswapV2",
+   "token0": 56,
+   "token1": 0,
+   "reserve0": "177633614968335",
+   "reserve1": "12698691257329364468",
+   "fee_bps": 30,
+   "tvl_eth": 25.39738251465873
+  },
+  {
+   "id": 51,
+   "address": "0x48e313460dd00100e22230e56e0a87b394066844",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 57,
+   "reserve0": "453824914524910421",
+   "reserve1": "20334875499984276648946",
+   "fee_bps": 30,
+   "tvl_eth": 0.9022534253194999
+  },
+  {
+   "id": 52,
+   "address": "0xc5be99a02c6857f9eac67bbce58df5572498f40c",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 58,
+   "reserve0": "108629668980408819816",
+   "reserve1": "116776273920867",
+   "fee_bps": 30,
+   "tvl_eth": 217.25933796081765
+  },
+  {
+   "id": 53,
+   "address": "0xca7c2771d248dcbe09eabe0ce57a62e18da178c0",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 59,
+   "reserve0": "1515180348750814183716",
+   "reserve1": "148347066486565477296",
+   "fee_bps": 30,
+   "tvl_eth": 3030.3606975016282
+  },
+  {
+   "id": 54,
+   "address": "0x7b73644935b8e68019ac6356c40661e1bc315860",
+   "dex": "UniswapV2",
+   "token0": 60,
+   "token1": 0,
+   "reserve0": "96611328399920745697233718361632",
+   "reserve1": "966844814491309897623",
+   "fee_bps": 30,
+   "tvl_eth": 1933.6896289826198
+  },
+  {
+   "id": 55,
+   "address": "0xb13201b48b1e61593df055576964d0b3aab66ea3",
+   "dex": "UniswapV2",
+   "token0": 61,
+   "token1": 0,
+   "reserve0": "6046961606700302402414",
+   "reserve1": "476738858771091103",
+   "fee_bps": 30,
+   "tvl_eth": 0.9534777175421821
+  },
+  {
+   "id": 56,
+   "address": "0x0c722a487876989af8a05fffb6e32e45cc23fb3a",
+   "dex": "UniswapV2",
+   "token0": 62,
+   "token1": 0,
+   "reserve0": "14863191648623919302094",
+   "reserve1": "27498456777099295961",
+   "fee_bps": 30,
+   "tvl_eth": 54.99691355419859
+  },
+  {
+   "id": 57,
+   "address": "0xf04543fbf20daee9b0357db966428ef2a4ae0f5a",
+   "dex": "UniswapV2",
+   "token0": 63,
+   "token1": 0,
+   "reserve0": "1873078455087983160404",
+   "reserve1": "196247444109535804",
+   "fee_bps": 30,
+   "tvl_eth": 0.3893611450617444
+  },
+  {
+   "id": 58,
+   "address": "0xa5e79baee540f000ef6f23d067cd3ac22c7d9fe6",
+   "dex": "UniswapV2",
+   "token0": 64,
+   "token1": 0,
+   "reserve0": "9615247151",
+   "reserve1": "2760203045970997314",
+   "fee_bps": 30,
+   "tvl_eth": 5.520406091941995
+  },
+  {
+   "id": 59,
+   "address": "0x2615b89ad032ccda6d67e1d511f0e4c9e3a5dc13",
+   "dex": "UniswapV2",
+   "token0": 65,
+   "token1": 0,
+   "reserve0": "4212461486466426319486",
+   "reserve1": "1531738653038427612",
+   "fee_bps": 30,
+   "tvl_eth": 3.063477306076855
+  },
+  {
+   "id": 60,
+   "address": "0x08650bb9dc722c9c8c62e79c2bafa2d3fc5b3293",
+   "dex": "UniswapV2",
+   "token0": 0,
+   "token1": 66,
+   "reserve0": "12881752404825963604",
+   "reserve1": "41088266791345108474816259",
+   "fee_bps": 30,
+   "tvl_eth": 25.763504809651927
+  },
+  {
+   "id": 61,
+   "address": "0x9c4fe5ffd9a9fc5678cfbd93aa2d4fd684b67c4c",
+   "dex": "UniswapV2",
+   "token0": 67,
+   "token1": 0,
+   "reserve0": "1214989646541266157422",
+   "reserve1": "3169071876729333940778",
+   "fee_bps": 30,
+   "tvl_eth": 6338.143753458668
+  },
+  {
+   "id": 62,
+   "address": "0x4d5ef58aac27d99935e5b6b4a6778ff292059991",
+   "dex": "UniswapV2",
+   "token0": 69,
+   "token1": 0,
+   "reserve0": "7339657181290111594691",
+   "reserve1": "174143552875159386342",
+   "fee_bps": 30,
+   "tvl_eth": 348.28710575031874
+  },
+  {
+   "id": 63,
+   "address": "0x8ae720a71622e824f576b4a8c03031066548a3b1",
+   "dex": "UniswapV2",
+   "token0": 70,
+   "token1": 0,
+   "reserve0": "41273694955508218450723",
+   "reserve1": "48118855169205106480",
+   "fee_bps": 30,
+   "tvl_eth": 96.23771033841021
+  },
+  {
+   "id": 64,
+   "address": "0xc730ef0f4973da9cc0ab8ab291890d3e77f58f79",
+   "dex": "UniswapV2",
+   "token0": 72,
+   "token1": 0,
+   "reserve0": "266393502480567614100225",
+   "reserve1": "1580270852156371927",
+   "fee_bps": 30,
+   "tvl_eth": 3.160541704312744
+  },
+  {
+   "id": 65,
+   "address": "0x5201883feeb05822ce25c9af8ab41fc78ca73fa9",
+   "dex": "UniswapV2",
+   "token0": 73,
+   "token1": 0,
+   "reserve0": "251064225903516757671400",
+   "reserve1": "457966619165557803",
+   "fee_bps": 30,
+   "tvl_eth": 0.9159332383311156
+  },
+  {
+   "id": 66,
+   "address": "0xf232d640a5700724748464ba8bd8bed21db609a6",
+   "dex": "UniswapV2",
+   "token0": 74,
+   "token1": 0,
+   "reserve0": "95647442141836092254120",
+   "reserve1": "149923576461297000",
+   "fee_bps": 30,
+   "tvl_eth": 0.299847152922594
+  },
+  {
+   "id": 67,
+   "address": "0x4dd26482738be6c06c31467a19dcda9ad781e8c4",
+   "dex": "UniswapV2",
+   "token0": 75,
+   "token1": 0,
+   "reserve0": "240210425021166518391268",
+   "reserve1": "24307087142250357718",
+   "fee_bps": 30,
+   "tvl_eth": 48.61417428450071
+  },
+  {
+   "id": 68,
+   "address": "0x97524f602706cdb64f9dfa71909ace06e98200b6",
+   "dex": "UniswapV2",
+   "token0": 76,
+   "token1": 0,
+   "reserve0": "9307175363536422006307",
+   "reserve1": "1146849830246937966",
+   "fee_bps": 30,
+   "tvl_eth": 2.2651941229742762
+  },
+  {
+   "id": 69,
+   "address": "0xa52566764daa95487526ba31a2c3671a6a82d336",
+   "dex": "UniswapV2",
+   "token0": 77,
+   "token1": 0,
+   "reserve0": "21459185332144141054921",
+   "reserve1": "59160474189742713",
+   "fee_bps": 30,
+   "tvl_eth": 0.11832094837948542
+  },
+  {
+   "id": 70,
+   "address": "0x755c1a8f71f4210cd7b60b9439451efcbeba33d1",
+   "dex": "UniswapV2",
+   "token0": 78,
+   "token1": 0,
+   "reserve0": "11105023828482698698939",
+   "reserve1": "6960275236369331953",
+   "fee_bps": 30,
+   "tvl_eth": 13.920550472738665
+  },
+  {
+   "id": 71,
+   "address": "0xce2cc0513634cef3a7c9c257e294ef5e3092f185",
+   "dex": "UniswapV2",
+   "token0": 79,
+   "token1": 0,
+   "reserve0": "37591219270156763410554",
+   "reserve1": "402051605752353900",
+   "fee_bps": 30,
+   "tvl_eth": 0.8041032115047078
+  },
+  {
+   "id": 72,
+   "address": "0xb784ced6994c928170b417bbd052a096c6fb17e2",
+   "dex": "UniswapV2",
+   "token0": 80,
+   "token1": 0,
+   "reserve0": "449025203274422439054",
+   "reserve1": "1913172546647178486",
+   "fee_bps": 30,
+   "tvl_eth": 3.826345093294357
+  },
+  {
+   "id": 73,
+   "address": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+   "dex": "UniswapV2",
+   "token0": 1,
+   "token1": 2,
+   "reserve0": "1211370431873",
+   "reserve1": "1211961996478",
+   "fee_bps": 30,
+   "tvl_eth": 1679.7530874196445
+  },
+  {
+   "id": 74,
+   "address": "0xae461ca67b15dc8dc81ce7615e0320da1a9ab8d5",
+   "dex": "UniswapV2",
+   "token0": 3,
+   "token1": 1,
+   "reserve0": "427944079726435506084054",
+   "reserve1": "427420615915",
+   "fee_bps": 30,
+   "tvl_eth": 593.1368131421099
+  },
+  {
+   "id": 75,
+   "address": "0x004375dff511095cc5a197a54140a24efef3a416",
+   "dex": "UniswapV2",
+   "token0": 4,
+   "token1": 1,
+   "reserve0": "81672439",
+   "reserve1": "38187998743",
+   "fee_bps": 30,
+   "tvl_eth": 52.82305066734482
+  },
+  {
+   "id": 76,
+   "address": "0xebfb684dd2b01e698ca6c14f10e4f289934a54d6",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 1,
+   "reserve0": "748183148663120020502",
+   "reserve1": "3016707905",
+   "fee_bps": 30,
+   "tvl_eth": 4.186322433516282
+  },
+  {
+   "id": 77,
+   "address": "0xd8c8a2b125527bf97c8e4845b25de7e964468f77",
+   "dex": "UniswapV2",
+   "token0": 6,
+   "token1": 1,
+   "reserve0": "38950045766134272567",
+   "reserve1": "294808383",
+   "fee_bps": 30,
+   "tvl_eth": 0.40910919658347233
+  },
+  {
+   "id": 78,
+   "address": "0x97c4adc5d28a86f9470c70dd91dc6cc2f20d2d4d",
+   "dex": "UniswapV2",
+   "token0": 23,
+   "token1": 1,
+   "reserve0": "58082943192591828524798",
+   "reserve1": "57663463535",
+   "fee_bps": 30,
+   "tvl_eth": 80.02029317810886
+  },
+  {
+   "id": 79,
+   "address": "0xf6dcdce0ac3001b2f67f750bc64ea5beb37b5824",
+   "dex": "UniswapV2",
+   "token0": 36,
+   "token1": 1,
+   "reserve0": "6942570204385042",
+   "reserve1": "26628050959",
+   "fee_bps": 30,
+   "tvl_eth": 36.952071795123445
+  },
+  {
+   "id": 80,
+   "address": "0xf1f27db872b7f6e8b873c97f785fe4f9a6c92161",
+   "dex": "UniswapV2",
+   "token0": 39,
+   "token1": 1,
+   "reserve0": "2111650684496116497476",
+   "reserve1": "2108508416",
+   "fee_bps": 30,
+   "tvl_eth": 2.90828518882574
+  },
+  {
+   "id": 81,
+   "address": "0x524847c615639e76fe7d0fe0b16be8c4eac9cf3c",
+   "dex": "UniswapV2",
+   "token0": 42,
+   "token1": 1,
+   "reserve0": "4373719255458224995024",
+   "reserve1": "4356473529",
+   "fee_bps": 30,
+   "tvl_eth": 6.045531566130379
+  },
+  {
+   "id": 82,
+   "address": "0x4e26311405906586742de36ad7db4ca2b6dab842",
+   "dex": "UniswapV2",
+   "token0": 60,
+   "token1": 1,
+   "reserve0": "6857003115941600013557347336",
+   "reserve1": "97274495",
+   "fee_bps": 30,
+   "tvl_eth": 0.13498900571464753
+  },
+  {
+   "id": 83,
+   "address": "0x6d74443bb2d50785989a7212ebfd3a8dbabd1f60",
+   "dex": "UniswapV2",
+   "token0": 67,
+   "token1": 1,
+   "reserve0": "1197491519972128446",
+   "reserve1": "4493867293",
+   "fee_bps": 30,
+   "tvl_eth": 6.23619457182116
+  },
+  {
+   "id": 84,
+   "address": "0xa40bb1c47f6dd27142a2bd7c93bfa98db9d1f5c5",
+   "dex": "UniswapV2",
+   "token0": 71,
+   "token1": 1,
+   "reserve0": "880763400635820084573295",
+   "reserve1": "207638047429",
+   "fee_bps": 30,
+   "tvl_eth": 288.14185641335416
+  },
+  {
+   "id": 85,
+   "address": "0xb20bd5d04be54f870d5c0d3ca85d82b34b836405",
+   "dex": "UniswapV2",
+   "token0": 3,
+   "token1": 2,
+   "reserve0": "17211371070156958899235",
+   "reserve1": "17236427668",
+   "fee_bps": 30,
+   "tvl_eth": 23.884252146764272
+  },
+  {
+   "id": 86,
+   "address": "0x0de0fa91b6dbab8c8503aaa2d1dfa91a192cb149",
+   "dex": "UniswapV2",
+   "token0": 4,
+   "token1": 2,
+   "reserve0": "426272",
+   "reserve1": "196677872",
+   "fee_bps": 30,
+   "tvl_eth": 0.27259127239896314
+  },
+  {
+   "id": 87,
+   "address": "0x5ac13261c181a9c3938bfe1b649e65d10f98566b",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 2,
+   "reserve0": "490667466816169604689",
+   "reserve1": "1974853947",
+   "fee_bps": 30,
+   "tvl_eth": 2.737104813778158
+  },
+  {
+   "id": 88,
+   "address": "0x9db10c305c671153662119d453c4d2c123725566",
+   "dex": "UniswapV2",
+   "token0": 6,
+   "token1": 2,
+   "reserve0": "27217013418761644860",
+   "reserve1": "203766615",
+   "fee_bps": 30,
+   "tvl_eth": 0.2824161167214563
+  },
+  {
+   "id": 89,
+   "address": "0xa14dfbaa23ee8e8b69878381f8fd1d0bc502c043",
+   "dex": "UniswapV2",
+   "token0": 8,
+   "token1": 2,
+   "reserve0": "317226405146332650",
+   "reserve1": "331529698",
+   "fee_bps": 30,
+   "tvl_eth": 0.45806895896032573
+  },
+  {
+   "id": 90,
+   "address": "0x773dd321873fe70553acc295b1b49a104d968cc8",
+   "dex": "UniswapV2",
+   "token0": 11,
+   "token1": 2,
+   "reserve0": "859507350268023988310685126",
+   "reserve1": "2779538796",
+   "fee_bps": 30,
+   "tvl_eth": 3.852380592586043
+  },
+  {
+   "id": 91,
+   "address": "0x88c095c8ba2c7a1353cf3d21e692c5d4d0f90793",
+   "dex": "UniswapV2",
+   "token0": 13,
+   "token1": 2,
+   "reserve0": "31367719392053085240017",
+   "reserve1": "1956021483",
+   "fee_bps": 30,
+   "tvl_eth": 2.7110034264082175
+  },
+  {
+   "id": 92,
+   "address": "0x05556053d0966c7701201a2103dcb56cf75bdd92",
+   "dex": "UniswapV2",
+   "token0": 2,
+   "token1": 31,
+   "reserve0": "1417219269",
+   "reserve1": "21880709799907831876379",
+   "fee_bps": 30,
+   "tvl_eth": 1.9637881760420683
+  },
+  {
+   "id": 93,
+   "address": "0xbbb9bf440d0f686487925fef3b0a0f9aa67753f6",
+   "dex": "UniswapV2",
+   "token0": 36,
+   "token1": 2,
+   "reserve0": "320265988828024",
+   "reserve1": "1229126714",
+   "fee_bps": 30,
+   "tvl_eth": 1.7035430142787817
+  },
+  {
+   "id": 94,
+   "address": "0x231b7589426ffe1b75405526fc32ac09d44364c4",
+   "dex": "UniswapV2",
+   "token0": 4,
+   "token1": 3,
+   "reserve0": "15251921",
+   "reserve1": "7104315169187252303768",
+   "fee_bps": 30,
+   "tvl_eth": 9.858671580508968
+  },
+  {
+   "id": 95,
+   "address": "0xf00e80f0de9aea0b33aa229a4014572777e422ee",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 3,
+   "reserve0": "523669115734117972323",
+   "reserve1": "2099719069914552554912",
+   "fee_bps": 30,
+   "tvl_eth": 2.9137841197419023
+  },
+  {
+   "id": 96,
+   "address": "0x6d4fd456edeca58cf53a8b586cd50754547dbdb2",
+   "dex": "UniswapV2",
+   "token0": 6,
+   "token1": 3,
+   "reserve0": "198752709438624708443",
+   "reserve1": "1510969233599970930028",
+   "fee_bps": 30,
+   "tvl_eth": 2.096774859725093
+  },
+  {
+   "id": 97,
+   "address": "0xf3194e22d3212a6f930a7c6a88003d43f68befab",
+   "dex": "UniswapV2",
+   "token0": 3,
+   "token1": 15,
+   "reserve0": "78123340665412155372",
+   "reserve1": "6643701568339009806",
+   "fee_bps": 30,
+   "tvl_eth": 0.10841190741832346
+  },
+  {
+   "id": 98,
+   "address": "0x96da3b8edea72329c791d9baf5521909791df560",
+   "dex": "UniswapV2",
+   "token0": 4,
+   "token1": 36,
+   "reserve0": "386283",
+   "reserve1": "46450637483688",
+   "fee_bps": 30,
+   "tvl_eth": 0.24830661139412608
+  },
+  {
+   "id": 99,
+   "address": "0xcd7989894bc033581532d2cd88da5db0a4b12859",
+   "dex": "UniswapV2",
+   "token0": 4,
+   "token1": 76,
+   "reserve0": "132156444",
+   "reserve1": "351195359744933617058711",
+   "fee_bps": 30,
+   "tvl_eth": 85.47444673995984
+  },
+  {
+   "id": 100,
+   "address": "0x9b2662dc8b80b0fe79310ad316b943cb5bb15e8b",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 6,
+   "reserve0": "970254602345498532361",
+   "reserve1": "515637104543799007353",
+   "fee_bps": 30,
+   "tvl_eth": 5.448610075962166
+  },
+  {
+   "id": 101,
+   "address": "0xdbb317929a4924e032bc21add1ce8e30a978c257",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 7,
+   "reserve0": "26728825845244002824",
+   "reserve1": "1289754683178502094",
+   "fee_bps": 30,
+   "tvl_eth": 0.15009972585234407
+  },
+  {
+   "id": 102,
+   "address": "0x71aa44cbed2ca17077aee7c5087e86a53fc01f6e",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 10,
+   "reserve0": "1723477911658079560089",
+   "reserve1": "53452213473387771210528",
+   "fee_bps": 30,
+   "tvl_eth": 9.678448411847425
+  },
+  {
+   "id": 103,
+   "address": "0x83c72bf7c69795b53497db3d214b4e42362f1b5e",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 15,
+   "reserve0": "23132286865783672780",
+   "reserve1": "7881172542456594919",
+   "fee_bps": 30,
+   "tvl_eth": 0.12893628815357744
+  },
+  {
+   "id": 104,
+   "address": "0x3fb41aedc135f619b8ea7ecf7268f26595e29f6d",
+   "dex": "UniswapV2",
+   "token0": 25,
+   "token1": 5,
+   "reserve0": "3150191951324791064163",
+   "reserve1": "39059298771790609157",
+   "fee_bps": 30,
+   "tvl_eth": 0.21934334383318096
+  },
+  {
+   "id": 105,
+   "address": "0x77253e7e781a74fc6fccb316969300695b7eae8e",
+   "dex": "UniswapV2",
+   "token0": 5,
+   "token1": 40,
+   "reserve0": "633974624983082254013",
+   "reserve1": "2544997877707758856958",
+   "fee_bps": 30,
+   "tvl_eth": 3.5601794840619787
+  },
+  {
+   "id": 106,
+   "address": "0x139b6a7c65d40a71e7281223ffcfca9446c1a816",
+   "dex": "UniswapV2",
+   "token0": 7,
+   "token1": 40,
+   "reserve0": "195914695145531847247",
+   "reserve1": "16284767236352448548236",
+   "fee_bps": 30,
+   "tvl_eth": 22.84336619941232
+  },
+  {
+   "id": 107,
+   "address": "0xe1573b9d29e2183b1af0e743dc2754979a40d237",
+   "dex": "UniswapV2",
+   "token0": 20,
+   "token1": 23,
+   "reserve0": "190437402915754534029575",
+   "reserve1": "30367725123533587614270",
+   "fee_bps": 30,
+   "tvl_eth": 41.83731288340288
+  },
+  {
+   "id": 108,
+   "address": "0x06a05c13d8e305ec67ab0e69c89c8220b8737a25",
+   "dex": "UniswapV2",
+   "token0": 25,
+   "token1": 37,
+   "reserve0": "1556979475630616577828",
+   "reserve1": "55603900710455314",
+   "fee_bps": 30,
+   "tvl_eth": 0.11061197603694886
+  },
+  {
+   "id": 109,
+   "address": "0xfc5211986172260fb6579eb06220b14f4389011f",
+   "dex": "UniswapV2",
+   "token0": 39,
+   "token1": 40,
+   "reserve0": "2032179179223305737230",
+   "reserve1": "2034885162470104014686",
+   "fee_bps": 30,
+   "tvl_eth": 2.7988325206285127
+  },
+  {
+   "id": 110,
+   "address": "0x397ff1542f962076d0bfe58ea045ffa2d347aca0",
+   "dex": "SushiSwap",
+   "token0": 1,
+   "token1": 0,
+   "reserve0": "101359052531",
+   "reserve1": "70403155351681010393",
+   "fee_bps": 30,
+   "tvl_eth": 140.65719612667655
+  },
+  {
+   "id": 111,
+   "address": "0x06da0fd433c1a5d7a4faa01111c044910a184553",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 2,
+   "reserve0": "166185638404727262153",
+   "reserve1": "239980104863",
+   "fee_bps": 30,
+   "tvl_eth": 332.3712768094545
+  },
+  {
+   "id": 112,
+   "address": "0xc3d03e4f041fd4cd388c549ee2a29a9e5075882f",
+   "dex": "SushiSwap",
+   "token0": 3,
+   "token1": 0,
+   "reserve0": "76157270792613703710890",
+   "reserve1": "52832412663208896199",
+   "fee_bps": 30,
+   "tvl_eth": 105.6648253264178
+  },
+  {
+   "id": 113,
+   "address": "0xceff51756c56ceffca006cd410b03ffc46dd3a58",
+   "dex": "SushiSwap",
+   "token0": 4,
+   "token1": 0,
+   "reserve0": "1608632701",
+   "reserve1": "520188186446717427810",
+   "fee_bps": 30,
+   "tvl_eth": 1040.3763728934348
+  },
+  {
+   "id": 114,
+   "address": "0xdafd66636e2561b0284edde37e42d192f2844d40",
+   "dex": "SushiSwap",
+   "token0": 5,
+   "token1": 0,
+   "reserve0": "2493257947566698870272",
+   "reserve1": "7031538443330467960",
+   "fee_bps": 30,
+   "tvl_eth": 14.00126352634115
+  },
+  {
+   "id": 115,
+   "address": "0xc40d16476380e4037e6b1a2594caf6a6cc8da967",
+   "dex": "SushiSwap",
+   "token0": 6,
+   "token1": 0,
+   "reserve0": "1013684378310885872855",
+   "reserve1": "5367494496875283881",
+   "fee_bps": 30,
+   "tvl_eth": 10.734988993750568
+  },
+  {
+   "id": 116,
+   "address": "0xd75ea151a61d06868e31f8988d28dfe5e9df57b4",
+   "dex": "SushiSwap",
+   "token0": 7,
+   "token1": 0,
+   "reserve0": "51769873151482714999",
+   "reserve1": "3011420700729571672",
+   "fee_bps": 30,
+   "tvl_eth": 6.022841401459143
+  },
+  {
+   "id": 117,
+   "address": "0xba13afecda9beb75de5c56bbaf696b880a5a50dd",
+   "dex": "SushiSwap",
+   "token0": 8,
+   "token1": 0,
+   "reserve0": "135881565981344646",
+   "reserve1": "99762415204640927",
+   "fee_bps": 30,
+   "tvl_eth": 0.19621042404166
+  },
+  {
+   "id": 118,
+   "address": "0x795065dcc9f64b5614c407a6efdc400da6221fb0",
+   "dex": "SushiSwap",
+   "token0": 9,
+   "token1": 0,
+   "reserve0": "595328970763439079519716",
+   "reserve1": "50558389140132774855",
+   "fee_bps": 30,
+   "tvl_eth": 101.11677828026555
+  },
+  {
+   "id": 119,
+   "address": "0x58dc5a51fe44589beb22e8ce67720b5bc5378009",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 10,
+   "reserve0": "2642818747926116037",
+   "reserve1": "28978497792085892512120",
+   "fee_bps": 30,
+   "tvl_eth": 5.251658161361649
+  },
+  {
+   "id": 120,
+   "address": "0x24d3dd4a62e29770cf98810b09f89d3a90279e7a",
+   "dex": "SushiSwap",
+   "token0": 11,
+   "token1": 0,
+   "reserve0": "196474479052964148289848371",
+   "reserve1": "440701879209065677",
+   "fee_bps": 30,
+   "tvl_eth": 0.8814037584181313
+  },
+  {
+   "id": 121,
+   "address": "0x7f8f7dd53d1f3ac1052565e3ff451d7fe666a311",
+   "dex": "SushiSwap",
+   "token0": 13,
+   "token1": 0,
+   "reserve0": "40773354018367865382585",
+   "reserve1": "1751548952888678733",
+   "fee_bps": 30,
+   "tvl_eth": 3.5030979057773575
+  },
+  {
+   "id": 122,
+   "address": "0xc558f600b34a5f69dd2f0d06cb8a88d829b7420a",
+   "dex": "SushiSwap",
+   "token0": 14,
+   "token1": 0,
+   "reserve0": "42250500664947324703833",
+   "reserve1": "5900121326913269504",
+   "fee_bps": 30,
+   "tvl_eth": 11.800242653826539
+  },
+  {
+   "id": 123,
+   "address": "0x31503dcb60119a812fee820bb7042752019f2355",
+   "dex": "SushiSwap",
+   "token0": 15,
+   "token1": 0,
+   "reserve0": "2258008029001557776233",
+   "reserve1": "18476397128671210644",
+   "fee_bps": 30,
+   "tvl_eth": 36.94109884183388
+  },
+  {
+   "id": 124,
+   "address": "0xa1d7b2d891e3a1f9ef4bbc5be20630c2feb1c470",
+   "dex": "SushiSwap",
+   "token0": 16,
+   "token1": 0,
+   "reserve0": "2276596666758627758709",
+   "reserve1": "182240507784816767",
+   "fee_bps": 30,
+   "tvl_eth": 0.3644810155696335
+  },
+  {
+   "id": 125,
+   "address": "0x088ee5007c98a9677165d78dd2109ae4a3d04d0c",
+   "dex": "SushiSwap",
+   "token0": 17,
+   "token1": 0,
+   "reserve0": "26915275539223876179",
+   "reserve1": "26896657000003976789",
+   "fee_bps": 30,
+   "tvl_eth": 53.791622812815675
+  },
+  {
+   "id": 126,
+   "address": "0x86f518368e0d49d5916e2bd9eb162e9952b7b04d",
+   "dex": "SushiSwap",
+   "token0": 18,
+   "token1": 0,
+   "reserve0": "11681968866351966980133",
+   "reserve1": "383049327980598067",
+   "fee_bps": 30,
+   "tvl_eth": 0.7660986559611961
+  },
+  {
+   "id": 127,
+   "address": "0x130f4322e5838463ee460d5854f5d472cfc8f253",
+   "dex": "SushiSwap",
+   "token0": 19,
+   "token1": 0,
+   "reserve0": "6781495703051949091619",
+   "reserve1": "176924194329129719",
+   "fee_bps": 30,
+   "tvl_eth": 0.34892985195431686
+  },
+  {
+   "id": 128,
+   "address": "0x7b504a15ef05f4eed1c07208c5815c49022a0c19",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 21,
+   "reserve0": "5406565042954235916",
+   "reserve1": "520898542457044760477084",
+   "fee_bps": 30,
+   "tvl_eth": 10.775517386562651
+  },
+  {
+   "id": 129,
+   "address": "0xa1181481beb2dc5de0daf2c85392d81c704bf75d",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 22,
+   "reserve0": "7675472829800805786",
+   "reserve1": "3861743251685986075932",
+   "fee_bps": 30,
+   "tvl_eth": 15.35094565960161
+  },
+  {
+   "id": 130,
+   "address": "0xec8c342bc3e07f05b9a782bc34e7f04fb9b44502",
+   "dex": "SushiSwap",
+   "token0": 23,
+   "token1": 0,
+   "reserve0": "3098234085456532572927",
+   "reserve1": "2139367589095962482",
+   "fee_bps": 30,
+   "tvl_eth": 4.2684062863443675
+  },
+  {
+   "id": 131,
+   "address": "0x1bec4db6c3bc499f3dbf289f5499c30d541fec97",
+   "dex": "SushiSwap",
+   "token0": 25,
+   "token1": 0,
+   "reserve0": "167848840527161863854794",
+   "reserve1": "5981379561197426136",
+   "fee_bps": 30,
+   "tvl_eth": 11.951392733737377
+  },
+  {
+   "id": 132,
+   "address": "0x0e26a21013f2f8c0362cfae608b4e69a249d5efc",
+   "dex": "SushiSwap",
+   "token0": 29,
+   "token1": 0,
+   "reserve0": "131096566317046853074304",
+   "reserve1": "2331619379419270454",
+   "fee_bps": 30,
+   "tvl_eth": 4.663238758838541
+  },
+  {
+   "id": 133,
+   "address": "0x001b6450083e531a5a7bf310bd2c1af4247e23d4",
+   "dex": "SushiSwap",
+   "token0": 32,
+   "token1": 0,
+   "reserve0": "14111507398898196159833",
+   "reserve1": "1897827587410328241",
+   "fee_bps": 30,
+   "tvl_eth": 3.7956551748206566
+  },
+  {
+   "id": 134,
+   "address": "0xee35e548c7457fcdd51ae95ed09108be660ea374",
+   "dex": "SushiSwap",
+   "token0": 33,
+   "token1": 0,
+   "reserve0": "70587927412661825066808",
+   "reserve1": "4630987658561204155",
+   "fee_bps": 30,
+   "tvl_eth": 9.237583977345961
+  },
+  {
+   "id": 135,
+   "address": "0x6a091a3406e0073c3cd6340122143009adac0eda",
+   "dex": "SushiSwap",
+   "token0": 34,
+   "token1": 0,
+   "reserve0": "296259519410300015008305",
+   "reserve1": "398947240692675087529",
+   "fee_bps": 30,
+   "tvl_eth": 797.8944813853502
+  },
+  {
+   "id": 136,
+   "address": "0x0c365789dbbb94a29f8720dc465554c587e897db",
+   "dex": "SushiSwap",
+   "token0": 35,
+   "token1": 0,
+   "reserve0": "5040212564942281850764",
+   "reserve1": "1833257975156107040",
+   "fee_bps": 30,
+   "tvl_eth": 3.6665159503122142
+  },
+  {
+   "id": 137,
+   "address": "0x279ca79d5fb2490721512c8ae4767e249d75f41b",
+   "dex": "SushiSwap",
+   "token0": 38,
+   "token1": 0,
+   "reserve0": "758912274325262612548",
+   "reserve1": "538318668106093415",
+   "fee_bps": 30,
+   "tvl_eth": 1.0706319351765319
+  },
+  {
+   "id": 138,
+   "address": "0x760166fa4f227da29ecac3bec348f5fa853a1f3c",
+   "dex": "SushiSwap",
+   "token0": 39,
+   "token1": 0,
+   "reserve0": "4442594344118126713203",
+   "reserve1": "3059296555491329278",
+   "fee_bps": 30,
+   "tvl_eth": 6.118593110982658
+  },
+  {
+   "id": 139,
+   "address": "0xf1f85b2c54a2bd284b1cf4141d64fd171bd85539",
+   "dex": "SushiSwap",
+   "token0": 41,
+   "token1": 0,
+   "reserve0": "3478795483052947894272",
+   "reserve1": "548309936378869167",
+   "fee_bps": 30,
+   "tvl_eth": 1.0966198727577383
+  },
+  {
+   "id": 140,
+   "address": "0x05767d9ef41dc40689678ffca0608878fb3de906",
+   "dex": "SushiSwap",
+   "token0": 44,
+   "token1": 0,
+   "reserve0": "55454792497437953992507",
+   "reserve1": "32571707013337988614",
+   "fee_bps": 30,
+   "tvl_eth": 65.14341402667598
+  },
+  {
+   "id": 141,
+   "address": "0xb5de0c3753b6e1b4dba616db82767f17513e6d4e",
+   "dex": "SushiSwap",
+   "token0": 45,
+   "token1": 0,
+   "reserve0": "982082122390319754171037738",
+   "reserve1": "33984255243260377692",
+   "fee_bps": 30,
+   "tvl_eth": 67.96851048652076
+  },
+  {
+   "id": 142,
+   "address": "0xc3f279090a47e80990fe3a9c30d24cb117ef91a8",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 46,
+   "reserve0": "142778419543399654608",
+   "reserve1": "144850479749800175794933",
+   "fee_bps": 30,
+   "tvl_eth": 285.5568390867993
+  },
+  {
+   "id": 143,
+   "address": "0xfb3cd0b8a5371fe93ef92e3988d30df7931e2820",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 47,
+   "reserve0": "2161709088093967273",
+   "reserve1": "569546477936749587845",
+   "fee_bps": 30,
+   "tvl_eth": 4.323418176187935
+  },
+  {
+   "id": 144,
+   "address": "0x18cd890f4e23422dc4aa8c2d6e0bd3f3bd8873d8",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 49,
+   "reserve0": "8853039702415892784",
+   "reserve1": "161068180438611026720662",
+   "fee_bps": 30,
+   "tvl_eth": 17.706079404831787
+  },
+  {
+   "id": 145,
+   "address": "0xe4ebd836832f1a8a81641111a5b081a2f90b9430",
+   "dex": "SushiSwap",
+   "token0": 53,
+   "token1": 0,
+   "reserve0": "118573677738867757121681",
+   "reserve1": "2136888217904982307",
+   "fee_bps": 30,
+   "tvl_eth": 4.273776435809965
+  },
+  {
+   "id": 146,
+   "address": "0x611cde65dea90918c0078ac0400a72b0d25b9bb1",
+   "dex": "SushiSwap",
+   "token0": 55,
+   "token1": 0,
+   "reserve0": "1234149667645807252444508",
+   "reserve1": "1841545091990907277",
+   "fee_bps": 30,
+   "tvl_eth": 3.6830901839818146
+  },
+  {
+   "id": 147,
+   "address": "0x742c15d71ea7444964bc39b0ed729b3729adc361",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 57,
+   "reserve0": "601441032129793283",
+   "reserve1": "27110406379694268294771",
+   "fee_bps": 30,
+   "tvl_eth": 1.2028820642595865
+  },
+  {
+   "id": 148,
+   "address": "0xcb2286d9471cc185281c4f763d34a962ed212962",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 58,
+   "reserve0": "11097478278481933116",
+   "reserve1": "11979544605528",
+   "fee_bps": 30,
+   "tvl_eth": 22.194956556963866
+  },
+  {
+   "id": 149,
+   "address": "0xb270176ba6075196df88b855c3ec7776871fdb33",
+   "dex": "SushiSwap",
+   "token0": 62,
+   "token1": 0,
+   "reserve0": "1443024338220235446047",
+   "reserve1": "2660524076171529483",
+   "fee_bps": 30,
+   "tvl_eth": 5.321048152343059
+  },
+  {
+   "id": 150,
+   "address": "0x7825de5586e4d2fd04459091bbe783fa243e1bf3",
+   "dex": "SushiSwap",
+   "token0": 63,
+   "token1": 0,
+   "reserve0": "243174246216725506841150",
+   "reserve1": "25274596133247215861",
+   "fee_bps": 30,
+   "tvl_eth": 50.54919226649443
+  },
+  {
+   "id": 151,
+   "address": "0x15e86e6f65ef7ea1dbb72a5e51a07926fb1c82e3",
+   "dex": "SushiSwap",
+   "token0": 0,
+   "token1": 66,
+   "reserve0": "165840566710138614",
+   "reserve1": "525060552676895382563685",
+   "fee_bps": 30,
+   "tvl_eth": 0.32922780955801045
+  },
+  {
+   "id": 152,
+   "address": "0xf957fc1b6ed557c698ed6f1d336e00f306773975",
+   "dex": "SushiSwap",
+   "token0": 67,
+   "token1": 0,
+   "reserve0": "57754182633035269",
+   "reserve1": "153864734024189988",
+   "fee_bps": 30,
+   "tvl_eth": 0.30128183637921296
+  },
+  {
+   "id": 153,
+   "address": "0x07d5695a24904cc1b6e3bd57cc7780b90618e3c4",
+   "dex": "SushiSwap",
+   "token0": 68,
+   "token1": 0,
+   "reserve0": "90171768055266711957517",
+   "reserve1": "970782636870441473",
+   "fee_bps": 30,
+   "tvl_eth": 1.9415652737408828
+  },
+  {
+   "id": 154,
+   "address": "0x34b13f8cd184f55d0bd4dd1fe6c07d46f245c7ed",
+   "dex": "SushiSwap",
+   "token0": 69,
+   "token1": 0,
+   "reserve0": "17868601058738742195",
+   "reserve1": "417706313210357907",
+   "fee_bps": 30,
+   "tvl_eth": 0.8354126264207158
+  },
+  {
+   "id": 155,
+   "address": "0x1241f4a348162d99379a23e73926cf0bfcbf131e",
+   "dex": "SushiSwap",
+   "token0": 73,
+   "token1": 0,
+   "reserve0": "194150138786342932319870",
+   "reserve1": "354958511884988210",
+   "fee_bps": 30,
+   "tvl_eth": 0.7082991003638631
+  },
+  {
+   "id": 156,
+   "address": "0xa8aec03d5cf2824fd984ee249493d6d4d6740e61",
+   "dex": "SushiSwap",
+   "token0": 75,
+   "token1": 0,
+   "reserve0": "12361883471314467736668",
+   "reserve1": "1249821048735616944",
+   "fee_bps": 30,
+   "tvl_eth": 2.499642097471234
+  },
+  {
+   "id": 157,
+   "address": "0xd86a120a06255df8d4e2248ab04d4267e23adfaa",
+   "dex": "SushiSwap",
+   "token0": 1,
+   "token1": 2,
+   "reserve0": "657649439",
+   "reserve1": "660174804",
+   "fee_bps": 30,
+   "tvl_eth": 0.912628165064293
+  },
+  {
+   "id": 158,
+   "address": "0xaaf5110db6e744ff70fb339de037b990a20bdace",
+   "dex": "SushiSwap",
+   "token0": 3,
+   "token1": 1,
+   "reserve0": "821033901237532930949",
+   "reserve1": "820865982",
+   "fee_bps": 30,
+   "tvl_eth": 1.1391257568097142
+  },
+  {
+   "id": 159,
+   "address": "0xba87dc891945dbb3caeeaf822de208d7ea89b298",
+   "dex": "SushiSwap",
+   "token0": 9,
+   "token1": 1,
+   "reserve0": "3093819792730614262741",
+   "reserve1": "379717199",
+   "fee_bps": 30,
+   "tvl_eth": 0.5254860848103227
+  },
+  {
+   "id": 160,
+   "address": "0x31fa985bb0c282a814e7f3f0dce88b2a44197f60",
+   "dex": "SushiSwap",
+   "token0": 71,
+   "token1": 1,
+   "reserve0": "3024806703931870663568",
+   "reserve1": "710901033",
+   "fee_bps": 30,
+   "tvl_eth": 0.9865260529616302
+  },
+  {
+   "id": 161,
+   "address": "0x055cedfe14bce33f985c41d9a1934b7654611aac",
+   "dex": "SushiSwap",
+   "token0": 3,
+   "token1": 2,
+   "reserve0": "176428749269877517495",
+   "reserve1": "176468955",
+   "fee_bps": 30,
+   "tvl_eth": 0.24458215097204916
+  },
+  {
+   "id": 162,
+   "address": "0x784178d58b641a4febf8d477a6abd28504273132",
+   "dex": "SushiSwap",
+   "token0": 4,
+   "token1": 2,
+   "reserve0": "1251526",
+   "reserve1": "576181317",
+   "fee_bps": 30,
+   "tvl_eth": 0.7985748306934108
+  },
+  {
+   "id": 163,
+   "address": "0x665daa5e280edd60b81c67d583ed85b9a5cc45a6",
+   "dex": "SushiSwap",
+   "token0": 6,
+   "token1": 2,
+   "reserve0": "38453099821521701570",
+   "reserve1": "286922707",
+   "fee_bps": 30,
+   "tvl_eth": 0.3976686598545508
+  },
+  {
+   "id": 164,
+   "address": "0x680a025da7b1be2c204d7745e809919bce074026",
+   "dex": "SushiSwap",
+   "token0": 9,
+   "token1": 2,
+   "reserve0": "1523276450934120593095",
+   "reserve1": "189256500",
+   "fee_bps": 30,
+   "tvl_eth": 0.258728895640895
+  },
+  {
+   "id": 165,
+   "address": "0xb27c7b131cf4915bec6c4bc1ce2f33f9ee434b9f",
+   "dex": "SushiSwap",
+   "token0": 19,
+   "token1": 2,
+   "reserve0": "39517788301903097150838",
+   "reserve1": "1448520756",
+   "fee_bps": 30,
+   "tvl_eth": 2.0076184064791383
+  },
+  {
+   "id": 166,
+   "address": "0x7ee3be9a82f051401ca028db1825ac2640884d0a",
+   "dex": "SushiSwap",
+   "token0": 3,
+   "token1": 9,
+   "reserve0": "182952652384360773999",
+   "reserve1": "1512430767580501562745",
+   "fee_bps": 30,
+   "tvl_eth": 0.2538837413158821
+  },
+  {
+   "id": 167,
+   "address": "0xc5578194d457dcce3f272538d1ad52c68d1ce849",
+   "dex": "SushiSwap",
+   "token0": 3,
+   "token1": 28,
+   "reserve0": "7903827355400930637227",
+   "reserve1": "4385723041396961773",
+   "fee_bps": 30,
+   "tvl_eth": 10.968156151616068
+  },
+  {
+   "id": 168,
+   "address": "0xa17661e7f2cd96633c25edc5455eb29170105ff0",
+   "dex": "SushiSwap",
+   "token0": 3,
+   "token1": 66,
+   "reserve0": "641093468664621525092",
+   "reserve1": "1414637729901843330098214",
+   "fee_bps": 30,
+   "tvl_eth": 0.8870178472925575
+  },
+  {
+   "id": 169,
+   "address": "0x110492b31c59716ac47337e616804e3e3adc0b4a",
+   "dex": "SushiSwap",
+   "token0": 4,
+   "token1": 76,
+   "reserve0": "2306499",
+   "reserve1": "6147710649345742292546",
+   "fee_bps": 30,
+   "tvl_eth": 1.4917677864521737
+  },
+  {
+   "id": 170,
+   "address": "0xe06f8d30ac334c857fc8c380c85969c150f38a6a",
+   "dex": "SushiSwap",
+   "token0": 9,
+   "token1": 23,
+   "reserve0": "73333452593743787044229",
+   "reserve1": "8989698476468676165060",
+   "fee_bps": 30,
+   "tvl_eth": 12.38501818484936
+  },
+  {
+   "id": 171,
+   "address": "0x2e8135be71230c6b1b4045696d41c09db0414226",
+   "dex": "PancakeV2",
+   "token0": 1,
+   "token1": 0,
+   "reserve0": "113000317093",
+   "reserve1": "78408676542582037133",
+   "fee_bps": 25,
+   "tvl_eth": 156.8119212525746
+  },
+  {
+   "id": 172,
+   "address": "0x17c1ae82d99379240059940093762c5e4539aba5",
+   "dex": "PancakeV2",
+   "token0": 0,
+   "token1": 2,
+   "reserve0": "81353980932868674446",
+   "reserve1": "117360899166",
+   "fee_bps": 25,
+   "tvl_eth": 162.65966531072874
+  },
+  {
+   "id": 173,
+   "address": "0x4ab6702b3ed3877e9b1f203f90cbef13d663b0e8",
+   "dex": "PancakeV2",
+   "token0": 4,
+   "token1": 0,
+   "reserve0": "328770063",
+   "reserve1": "106509221153191110837",
+   "fee_bps": 25,
+   "tvl_eth": 212.6376769004676
+  },
+  {
+   "id": 174,
+   "address": "0x20e95253e54490d8d30ea41574b24f741ee70201",
+   "dex": "ShibaSwap",
+   "token0": 1,
+   "token1": 0,
+   "reserve0": "9520903336",
+   "reserve1": "6622744723872970373",
+   "fee_bps": 30,
+   "tvl_eth": 13.212273935032103
+  },
+  {
+   "id": 175,
+   "address": "0x703b120f15ab77b986a24c6f9262364d02f9432f",
+   "dex": "ShibaSwap",
+   "token0": 0,
+   "token1": 2,
+   "reserve0": "16082191714919984711",
+   "reserve1": "23127734667",
+   "fee_bps": 30,
+   "tvl_eth": 32.05453951923549
+  },
+  {
+   "id": 176,
+   "address": "0x8faf958e36c6970497386118030e6297fff8d275",
+   "dex": "ShibaSwap",
+   "token0": 3,
+   "token1": 0,
+   "reserve0": "3971755953068205660015",
+   "reserve1": "2751779882644144490",
+   "fee_bps": 30,
+   "tvl_eth": 5.503559765288289
+  },
+  {
+   "id": 177,
+   "address": "0x86cccda3799a43fbceb4cec6ad8b028f5bf8b3dd",
+   "dex": "ShibaSwap",
+   "token0": 4,
+   "token1": 0,
+   "reserve0": "40012933",
+   "reserve1": "12934959550743799348",
+   "fee_bps": 30,
+   "tvl_eth": 25.8699191014876
+  },
+  {
+   "id": 178,
+   "address": "0x9d406c4067a53f65de1a8a9273d55bfea5870a75",
+   "dex": "ShibaSwap",
+   "token0": 5,
+   "token1": 0,
+   "reserve0": "5734574492503224932473",
+   "reserve1": "16115244173069509484",
+   "fee_bps": 30,
+   "tvl_eth": 32.20336217491343
+  },
+  {
+   "id": 179,
+   "address": "0xf15fd4dc6a1d3c0aa8bbab46db6400f53a49f737",
+   "dex": "ShibaSwap",
+   "token0": 6,
+   "token1": 0,
+   "reserve0": "1115046180624719545540",
+   "reserve1": "5909106225437744000",
+   "fee_bps": 30,
+   "tvl_eth": 11.817228540617556
+  },
+  {
+   "id": 180,
+   "address": "0x6cbefa95e42960e579c2a3058c05c6a08e2498e9",
+   "dex": "ShibaSwap",
+   "token0": 9,
+   "token1": 0,
+   "reserve0": "14823871664977338116791",
+   "reserve1": "1259516097233357188",
+   "fee_bps": 30,
+   "tvl_eth": 2.51783840198539
+  },
+  {
+   "id": 181,
+   "address": "0xcf6daab95c476106eca715d48de4b13287ffdeaa",
+   "dex": "ShibaSwap",
+   "token0": 11,
+   "token1": 0,
+   "reserve0": "264472970295493848694035612178",
+   "reserve1": "596022661497504515344",
+   "fee_bps": 30,
+   "tvl_eth": 1192.045322995009
+  },
+  {
+   "id": 182,
+   "address": "0xbb6d133d7f36705ea058cfd706082aa382f23de9",
+   "dex": "ShibaSwap",
+   "token0": 13,
+   "token1": 0,
+   "reserve0": "6310287891729586993860",
+   "reserve1": "272569594966985914",
+   "fee_bps": 30,
+   "tvl_eth": 0.5451391899339718
+  },
+  {
+   "id": 183,
+   "address": "0xd94e796cf6d4b3a0ad3a3dbdfb9e30036ec1cb4a",
+   "dex": "ShibaSwap",
+   "token0": 15,
+   "token1": 0,
+   "reserve0": "7895278138872775725",
+   "reserve1": "63645555594131107",
+   "fee_bps": 30,
+   "tvl_eth": 0.12729111118826222
+  },
+  {
+   "id": 184,
+   "address": "0xf3033c8d381f16d9d466b0517e6ccced0f493fb6",
+   "dex": "ShibaSwap",
+   "token0": 16,
+   "token1": 0,
+   "reserve0": "4112398023559916351060",
+   "reserve1": "329615701190771834",
+   "fee_bps": 30,
+   "tvl_eth": 0.6592314023815437
+  },
+  {
+   "id": 185,
+   "address": "0x6d2a35e903f95a8aca302de7688d12e26f1a08d8",
+   "dex": "ShibaSwap",
+   "token0": 0,
+   "token1": 21,
+   "reserve0": "483546306208463361",
+   "reserve1": "46225426231831772519896",
+   "fee_bps": 30,
+   "tvl_eth": 0.9562378149742047
+  },
+  {
+   "id": 186,
+   "address": "0x5e8981ac03c349ecff06ad1b0fe70c2f573ac790",
+   "dex": "ShibaSwap",
+   "token0": 25,
+   "token1": 0,
+   "reserve0": "7709021379309865142052",
+   "reserve1": "273838983826568003",
+   "fee_bps": 30,
+   "tvl_eth": 0.547677967653136
+  },
+  {
+   "id": 187,
+   "address": "0x540c57a187e8405df4522b3786b774cecbf2fb5f",
+   "dex": "ShibaSwap",
+   "token0": 60,
+   "token1": 0,
+   "reserve0": "1177073123917233598577029382735",
+   "reserve1": "11783374698130978466",
+   "fee_bps": 30,
+   "tvl_eth": 23.559287818205757
+  },
+  {
+   "id": 188,
+   "address": "0x42bf7367d96afeeecdb6209c8a6573ce6d55b511",
+   "dex": "ShibaSwap",
+   "token0": 0,
+   "token1": 66,
+   "reserve0": "145169117622789071",
+   "reserve1": "469399251840147322942736",
+   "fee_bps": 30,
+   "tvl_eth": 0.29033823524557817
+  },
+  {
+   "id": 189,
+   "address": "0x4610ba8d5d10fba8c048a2051a0883ce04eabace",
+   "dex": "ShibaSwap",
+   "token0": 3,
+   "token1": 1,
+   "reserve0": "2063510557617237391683",
+   "reserve1": "2064588589",
+   "fee_bps": 30,
+   "tvl_eth": 2.863537498828139
+  },
+  {
+   "id": 190,
+   "address": "0x9379f5e035cf6148c6bbee1d6415795cc773b0a4",
+   "dex": "ShibaSwap",
+   "token0": 11,
+   "token1": 1,
+   "reserve0": "2751356667961880477597567525",
+   "reserve1": "8915899083",
+   "fee_bps": 30,
+   "tvl_eth": 12.372702138071318
+  },
+  {
+   "id": 191,
+   "address": "0x98c2b0681d8bf07767826ea8bd3b11b0ca421631",
+   "dex": "ShibaSwap",
+   "token0": 11,
+   "token1": 2,
+   "reserve0": "4602701585777600181190352467",
+   "reserve1": "14942849730",
+   "fee_bps": 30,
+   "tvl_eth": 20.71046620418591
+  },
+  {
+   "id": 192,
+   "address": "0xd00f09c2acdb2aaca842060029fb9ddc05739b28",
+   "dex": "ShibaSwap",
+   "token0": 3,
+   "token1": 11,
+   "reserve0": "75523755605450642995",
+   "reserve1": "23780614072682894763979403",
+   "fee_bps": 30,
+   "tvl_eth": 0.10480445831993412
+  },
+  {
+   "id": 193,
+   "address": "0x2e4405dc1317e7d1cbfdb0b2073d3662b5da13db",
+   "dex": "ShibaSwap",
+   "token0": 4,
+   "token1": 11,
+   "reserve0": "482768",
+   "reserve1": "69224788334842206472641500",
+   "fee_bps": 30,
+   "tvl_eth": 0.31201330358134555
+  },
+  {
+   "id": 194,
+   "address": "0xa808ee750c59566b32fefa225b28d12bf5b1ca53",
+   "dex": "ShibaSwap",
+   "token0": 5,
+   "token1": 11,
+   "reserve0": "149461127790368098738",
+   "reserve1": "188411804515896006604258184",
+   "fee_bps": 30,
+   "tvl_eth": 0.8393213542864332
+  },
+  {
+   "id": 195,
+   "address": "0xfd250955ce777cfd672ef3163238175e360ba8c2",
+   "dex": "ShibaSwap",
+   "token0": 6,
+   "token1": 11,
+   "reserve0": "11470654035251093851",
+   "reserve1": "27550490105440658115359994",
+   "fee_bps": 30,
+   "tvl_eth": 0.12156567378130897
+  },
+  {
+   "id": 196,
+   "address": "0x256ad58156557605274b3392f8bfe05e1e4fca8a",
+   "dex": "ShibaSwap",
+   "token0": 13,
+   "token1": 11,
+   "reserve0": "22845728862221352202712",
+   "reserve1": "442102943330991055182744896",
+   "fee_bps": 30,
+   "tvl_eth": 1.984930909460633
+  },
+  {
+   "id": 197,
+   "address": "0x024344da138b76ff2f5ce2386abdb4c97659b181",
+   "dex": "ShibaSwap",
+   "token0": 60,
+   "token1": 11,
+   "reserve0": "31616711094426095579472903897",
+   "reserve1": "142231682143539830397445288",
+   "fee_bps": 30,
+   "tvl_eth": 0.6328130184977523
+  }
+ ]
+}

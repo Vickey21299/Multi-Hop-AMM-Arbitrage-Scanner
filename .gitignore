@@ -1,0 +1,12 @@
+# secrets / local config
+.env
+**/.env
+!**/.env.example
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# node
+node_modules/
+frontend/dist/

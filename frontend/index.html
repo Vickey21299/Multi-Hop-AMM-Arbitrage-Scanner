@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arbitrage Scanner</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="app-title">Arbitrage Scanner</h1>
+    <span id="api-status" class="pill">API …</span>
+    <span id="ai-status" class="pill">AI …</span>
+    <button id="btn-guide" class="link guide-btn" title="Show the step-by-step guide">? Guide</button>
+    <nav>
+      <button class="tab active" data-tab="scan">Scanner</button>
+      <button class="tab" data-tab="pools">Pools</button>
+      <button class="tab" data-tab="bench">Benchmarks</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================= SCANNER ======================= -->
+    <section id="tab-scan" class="tab-panel">
+      <div class="controls card">
+        <fieldset>
+          <legend>1 · Pool discovery</legend>
+          <label>Source
+            <select id="source">
+              <option value="cache">Cache (last on-chain snapshot)</option>
+              <option value="onchain">On-chain (Ethereum, live RPC)</option>
+              <option value="synthetic">Synthetic (scale test)</option>
+            </select>
+          </label>
+          <label id="pools-wrap">Synthetic pools <input id="n-pools" type="number" min="10" max="50000" step="50" /></label>
+          <label>Min TVL (ETH) <input id="min-tvl" type="number" min="0" step="0.1" placeholder="env default" /></label>
+          <button id="btn-discover" class="primary">Discover pools</button>
+        </fieldset>
+        <fieldset>
+          <legend>2 · Path finding</legend>
+          <label>Solver
+            <select id="solver">
+              <option value="pruned">Pruned DFS + closed form (fast)</option>
+              <option value="vector">Vectorised watch-list (fastest re-scan)</option>
+              <option value="naive">Naive: enumerate + golden-section</option>
+            </select>
+          </label>
+          <label>Max hops <input id="max-hops" type="number" min="2" max="6" /></label>
+          <label>Fee multiplier <input id="fee-mult" type="number" min="0" max="2" step="0.1" title="1 = real fees, 0 = no fees" /></label>
+          <label>Gas (gwei) <input id="gas" type="number" min="0" step="1" placeholder="env default" /></label>
+          <button id="btn-scan" class="primary">Scan</button>
+        </fieldset>
+        <fieldset>
+          <legend>3 · Live updates</legend>
+          <button id="btn-refresh">Refresh reserves (incremental)</button>
+          <label class="inline"><input id="live" type="checkbox" /> Auto-refresh</label>
+        </fieldset>
+      </div>
+
+      <div id="stats" class="stats"></div>
+      <div id="msg" class="msg"></div>
+
+      <!-- ================= visual insights (rendered after every scan) ================= -->
+      <section id="insights" class="insights hidden">
+        <div class="card flow-card">
+          <div class="card-head">
+            <h2>Best route <span id="flow-meta" class="muted"></span></h2>
+            <span class="note">Follow this route through these pools and this is the outcome (exact integer simulation).</span>
+          </div>
+          <div id="best-flow" class="chart"></div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h2>Token graph <span class="muted">top 15 cycles · pools coloured by DEX</span></h2>
+            <div id="net-legend" class="legend"></div>
+            <div id="net-graph" class="chart"></div>
+            <p class="note">Hover a row in the opportunities table to trace its cycle here.</p>
+          </div>
+          <div class="card analysis-card">
+            <h2>Scan analysis <span class="muted">facts from the engine's numbers</span></h2>
+            <ul id="analysis-list" class="analysis"></ul>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h2>Hops by DEX <span class="muted">all cycles</span></h2><div id="dex-donut" class="chart"></div></div>
+          <div class="card"><h2>Cycles by hop count</h2><div id="hop-bars" class="chart"></div></div>
+          <div class="card"><h2>Break-even gas price <span class="muted">top 10 · log scale</span></h2><div id="be-plot" class="chart"></div></div>
+        </div>
+      </section>
+
+      <div id="ai-summary" class="card ai-card hidden">
+        <div class="card-head">
+          <h2>✦ AI market read <span id="ai-summary-meta" class="muted"></span></h2>
+          <button id="ai-summary-close" class="link" aria-label="Hide AI summary">hide</button>
+        </div>
+        <p id="ai-summary-text"></p>
+        <p class="note">Numbers are computed by Python. The AI only adds the qualitative assessment.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Opportunities</h2>
+          <div class="head-tools">
+            <label class="inline">AI priority
+              <select id="ai-filter" class="compact">
+                <option value="all">all</option><option value="high">high</option>
+                <option value="medium">medium</option><option value="low">low</option>
+              </select>
+            </label>
+            <label class="inline"><input id="only-net" type="checkbox" /> only net-positive after gas</label>
+            <button id="btn-ai-analyze" class="ai-btn">✦ AI analysis</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="opps">
+            <thead><tr>
+              <th>#</th><th>Path</th><th>DEXes</th><th>Hops</th><th class="num">Optimal input</th>
+              <th class="num">Gross profit</th><th class="num">Profit (ETH)</th><th class="num">Gas (ETH)</th>
+              <th class="num">Net (ETH)</th><th class="num">ROI %</th><th>Priority</th><th>Risk</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= POOLS ======================= -->
+    <section id="tab-pools" class="tab-panel hidden">
+      <div class="card">
+        <div class="card-head"><h2>Pools <span id="pool-count" class="muted"></span></h2></div>
+        <div class="table-wrap">
+          <table id="pools"><thead><tr>
+            <th>DEX</th><th>Pair</th><th class="num">Fee %</th><th class="num">TVL (ETH)</th><th>Address</th>
+          </tr></thead><tbody></tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= BENCHMARK ======================= -->
+    <section id="tab-bench" class="tab-panel hidden">
+      <div class="controls card">
+        <fieldset>
+          <legend>Scaling benchmark (synthetic graphs)</legend>
+          <label>Pool counts <input id="bench-sizes" value="100,250,500,1000,2000,5000" /></label>
+          <label>Max hops <input id="bench-hops" type="number" min="2" max="5" value="3" /></label>
+          <button id="btn-bench" class="primary">Run benchmark</button>
+        </fieldset>
+      </div>
+      <div class="card">
+        <h2>Solve time vs pool count <span class="muted">(log–log, ms)</span></h2>
+        <div id="bench-chart" class="chart"></div>
+      </div>
+      <div class="card">
+        <h2>Results table</h2>
+        <div class="table-wrap"><table id="bench-table"></table></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- detail drawer -->
+  <div id="backdrop" class="backdrop"></div>
+  <aside id="drawer" class="drawer" aria-label="Opportunity details">
+    <button id="drawer-close" class="close" aria-label="Close">×</button>
+    <div id="drawer-body"></div>
+  </aside>
+  <!-- AI chat -->
+  <button id="chat-fab" class="chat-fab">✦ Ask AI</button>
+  <aside id="chat" class="drawer chat" aria-label="AI assistant">
+    <div class="chat-head">
+      <h2>✦ AI analyst <span id="chat-model" class="muted"></span></h2>
+      <button id="chat-close" class="close" aria-label="Close">×</button>
+    </div>
+    <div id="chat-log" class="chat-log"></div>
+    <div id="chat-suggest" class="chat-suggest">
+      <button class="chip">Is #1 profitable after gas?</button>
+      <button class="chip">What if gas rises 20%?</button>
+      <button class="chip">Compare the top 5</button>
+      <button class="chip">Which pool causes the most slippage?</button>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" autocomplete="off" placeholder="Ask about the opportunities…" />
+      <button class="primary" type="submit">Send</button>
+    </form>
+    <p class="note">The AI reads Python's numbers through tools. It never computes profits itself.</p>
+  </aside>
+  <div id="tooltip" class="tooltip hidden"></div>
+
+  <!-- loading overlay -->
+  <div id="loading" class="loading" role="status" aria-live="polite">
+    <div class="loading-card">
+      <svg class="spinner" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="20" /><circle class="arc" cx="25" cy="25" r="20" /></svg>
+      <div>
+        <div id="loading-title" class="loading-title">Working…</div>
+        <div id="loading-sub" class="muted"></div>
+        <div id="loading-time" class="loading-time">0.0 s</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- first-visit guide -->
+  <div id="coach-ring" class="coach-ring"></div>
+  <div id="coach" class="coach" role="dialog" aria-live="polite">
+    <div class="coach-top"><span id="coach-step" class="muted"></span><button id="coach-skip" class="link">Skip guide</button></div>
+    <h3 id="coach-title"></h3>
+    <p id="coach-text"></p>
+    <button id="coach-next" class="primary">Next</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
